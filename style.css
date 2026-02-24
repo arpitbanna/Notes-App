@@ -1,0 +1,68 @@
+/* Body */
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #e0f2f4;
+}
+/* Main Container */
+.container{
+    margin: auto;
+    padding: 25px;
+    max-width: 500px;
+    background-color: #2641d9;
+    border: 2px solid black;
+    border-radius: 25px ;
+    box-shadow: 2px 2px 2px black;
+}
+
+#heading{
+    color: #fff ;
+    text-align: center;
+    font-size: 50px;
+    text-shadow: 3px 3px 3px black;
+}
+
+/* Menu */
+.menu{
+    display: grid;
+    grid-template-columns: 4fr 1fr ;
+}
+/* Input Box */
+input{
+    margin: 5px;
+    padding: 10px;
+    color: black ;
+    background-color: #e0f2f4;
+    text-align: left;
+    font-size: 15px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+/* Button */
+button{
+    margin: 5px;
+    padding: 10px;
+    color: #000 ;
+    background-color: #e0f2f4;
+    text-align: center;
+    font-size: 15px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+button:hover{
+    border: 2px solid white;
+}
+button:active{
+    font-size: 14px ;
+}
+
+/* Output */
+#notesContainer {
+    color: #fff ;
+    margin: auto;
+    padding: 10px;
+}
+table ,tr,td{
+    padding: 5px;
+    font-size: 20px;
+}
