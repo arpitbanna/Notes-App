@@ -1,15 +1,15 @@
 let notes = [
-{text: 'Arpit Banna', id: 1771861264606},
-{text: 'Dorris', id: 1771861269090},
-{text: 'Lakshya', id: 1771861272894},
-{text: 'Dothraki', id: 1771861276715},
-{text: 'Mit', id: 1771861280552},
-{text: 'Aryan', id: 1771861284136},
-{text: 'Tyagi', id: 1771861287248},
-{text: 'Rohit', id: 1771861290965},
-{text: 'Raj Kumar', id: 1771861345114},
-{text: 'Zahir', id: 1771861361498},
-{text: 'Aditya', id: 1771861365273}
+// {text: 'Arpit Banna', id: 1771861264606},
+// {text: 'Dorris', id: 1771861269090},
+// {text: 'Lakshya', id: 1771861272894},
+// {text: 'Dothraki', id: 1771861276715},
+// {text: 'Mit', id: 1771861280552},
+// {text: 'Aryan', id: 1771861284136},
+// {text: 'Tyagi', id: 1771861287248},
+// {text: 'Rohit', id: 1771861290965},
+// {text: 'Raj Kumar', id: 1771861345114},
+// {text: 'Zahir', id: 1771861361498},
+// {text: 'Aditya', id: 1771861365273}
 ]
 
 // Selector 
